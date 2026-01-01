@@ -1,0 +1,25 @@
+# Fichiers temporaires
+*.log
+*.tmp
+*.swp
+*~
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jenkins workspace (si cloné localement)
+workspace/
+.jenkins/
+
+# Tokens et secrets (ne jamais commiter!)
+*.token
+*.secret
+.env
+secrets.txt
+
